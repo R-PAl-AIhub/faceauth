@@ -7,7 +7,10 @@
     "icon": "./assets/icon.png",
     "userInterfaceStyle": "light",
     "ios": {
-      "supportsTablet": true
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "FaceAuth needs your camera to enroll and verify faces."
+      }
     },
     "android": {
       "adaptiveIcon": {
@@ -16,10 +19,27 @@
         "backgroundImage": "./assets/android-icon-background.png",
         "monochromeImage": "./assets/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.CAMERA"
+      ],
+      "package": "com.ratulpal0302.faceauth"
     },
     "web": {
       "favicon": "./assets/favicon.png"
+    },
+    "plugins": [
+      [
+        "react-native-vision-camera",
+        {
+          "cameraPermissionText": "FaceAuth needs your camera to enroll and verify faces."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "0b144da8-e10a-4fdd-8050-b86cf46ae46c"
+      }
     }
   }
 }
