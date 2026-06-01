@@ -34,7 +34,8 @@
         {
           "cameraPermissionText": "FaceAuth needs your camera to enroll and verify faces."
         }
-      ]
+      ],
+      "react-native-fast-tflite"
     ],
     "extra": {
       "eas": {
